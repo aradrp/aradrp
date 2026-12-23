@@ -110,12 +110,6 @@
   <img src="assets/badges/git.svg" alt="Git">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
-  <img alt="Primary languages of 14 public repositories: Python 9, Java 2, C++ 1, Jupyter Notebook 1, VHDL 1" src="assets/languages-dark.svg" width="100%">
-</picture>
-
 ## <img src="assets/ui/connect.svg" width="26" height="26" alt=""> &nbsp;Let's connect
 
 Questions about a project, or an idea you'd like to talk through? Send me a message.
